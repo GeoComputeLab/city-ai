@@ -1,5 +1,37 @@
 # DO NOT EDIT, GENERATED AUTOMATICALLY
 
+- id: doi:10.1016/j.compenvurbsys.2026.102458
+  title: 'Customized decision-making support per location''s characteristics of spatial
+    accessibility: A case study of emergency healthcare in New York City'
+  authors:
+  - Jinwoo Park
+  - Fangzheng Lyu
+  - Alexander Michels
+  - Ian Zhang
+  - Shaowen Wang
+  publisher: Computers, Environment and Urban Systems
+  date: '2026-09-01'
+  link: https://doi.org/hcj8j3
+  orcid: 0000-0001-5180-0380
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1111/tgis.70394
+  title: "VLM4S: A Vision\u2010Language Model Framework for Geographically and Environmentally\
+    \ Informed Soundscape Assessment"
+  authors:
+  - Pengyu Chen
+  - Sicheng Wang
+  - Fangzheng Lyu
+  - John A. Kupfer
+  - Cuizhen Wang
+  - Xiao Huang
+  - Tiancheng Li
+  publisher: Transactions in GIS
+  date: '2026-09-01'
+  link: https://doi.org/hcj8j4
+  orcid: 0000-0001-5180-0380
+  plugin: orcid.py
+  file: orcid.yaml
 - id: doi:10.1016/j.apgeog.2026.103992
   title: Does stadium construction drive surrounding urban development? Evidence from
     spatiotemporal impacts of large-scale stadiums in China

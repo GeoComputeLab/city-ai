@@ -15,25 +15,11 @@ The **CITY-AI Webinar Series** brings together leading scientists, urban practit
 
 ## Featured Presentations & Topics
 
-Details will be posted soon.
+Below are webinars and invited lectures from the CITY-AI research network:
 
-<!-- Below are representative talks and invited speakers from the CITY-AI research network:
-
-| Webinar Topic                                                     | Featured Speaker / Lead         | Institution                               |
-| :---------------------------------------------------------------- | :------------------------------ | :---------------------------------------- |
-| **Video Machine Learning for Complex Urban Dynamics**             | Dr. Fangzheng Lyu               | Virginia Tech                             |
-| **Scalable Spatial Accessibility Algorithms & CyberGIS**          | Dr. Alexander Michels           | University of Texas at Dallas             |
-| **National Composable Computing & NSF Anvil Ecosystem**           | Dr. Carol Song & Chris Thompson | Purdue University RCAC                    |
-| **Streaming Data Cyberinfrastructure (StreamCI)**                 | Dr. JaeWoo Shin                 | Purdue University RCAC                    |
-| **Multimodal Urban Retrofitting with Vision Transformers**        | Raj Bhattarai                   | Virginia Tech                             |
-| **I-GUIDE Platform for Geospatial Data-Intensive Convergence**    | Dr. Shaowen Wang                | University of Illinois Urbana-Champaign   |
-| **Reproducibility & Replicability in GIScience**                  | Dr. Daniel Sui                  | Virginia Tech                             |
-| **A Century of Shaping Tomorrow’s Cities & Green Urbanism**       | Dr. Yan Song                    | UNC Chapel Hill                           |
-| **LLMs vs. Generative Models for Conflict Event Analytics**       | Dr. Patrick Brandt              | University of Texas at Dallas             |
-| **Inequality of Air Pollution Exposure via Agent-Based Modeling** | Dr. Jeon-Young Kang             | Kyung Hee University (South Korea)        |
-| **Address-Level Broadband Analytics to Close Digital Divides**    | Brandon Herndon                 | VT Center for Geospatial Info Tech (CGIT) |
-| **Temporal Dynamics of EV Charging Station Accessibility**        | Jinwoo Park                     | Kyung Hee University (South Korea)        |
-| **The 5R Framework Approach for Urban Retrofitting**              | Xinlin Ma                       | Virginia Tech                             | -->
+| Date | Webinar Topic | Featured Speaker / Lead | Institution | Register | Details |
+| :--- | :--- | :--- | :--- | :---: | :---: |
+| Nov 12, 2026 | **The Geography of Access** | Dr. Alexander Michels | The University of Texas at Dallas | <a href="https://docs.google.com/forms/d/e/1FAIpQLSdmUobsB7OUIg9swEmIerBumRIcSgTrLRdof5l3LBPi_JLwmg/viewform" target="_blank" rel="noopener noreferrer">Register</a> | <a href="{{ "/webinar/the-geography-of-access/" | relative_url }}" target="_blank" rel="noopener noreferrer">Details</a> |
 
 {% include section.html %}
 
