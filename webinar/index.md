@@ -17,9 +17,9 @@ The **CITY-AI Webinar Series** brings together leading scientists, urban practit
 
 Below are webinars and invited lectures from the CITY-AI research network:
 
-| Date | Webinar Topic | Featured Speaker / Lead | Institution | Register | Details |
-| :--- | :--- | :--- | :--- | :---: | :---: |
-| Nov 12, 2026 | **The Geography of Access** | Dr. Alexander Michels | The University of Texas at Dallas | <a href="https://docs.google.com/forms/d/e/1FAIpQLSdmUobsB7OUIg9swEmIerBumRIcSgTrLRdof5l3LBPi_JLwmg/viewform" target="_blank" rel="noopener noreferrer">Register</a> | <a href="{{ "/webinar/the-geography-of-access/" | relative_url }}" target="_blank" rel="noopener noreferrer">Details</a> |
+| Date | Webinar Topic | Featured Speaker / Lead | Institution | Register | Details | Recording |
+| :--- | :--- | :--- | :--- | :---: | :---: | :---: |
+| Nov 12, 2026 | **The Geography of Access** | Dr. Alexander Michels | The University of Texas at Dallas | <a href="https://docs.google.com/forms/d/e/1FAIpQLSdmUobsB7OUIg9swEmIerBumRIcSgTrLRdof5l3LBPi_JLwmg/viewform" target="_blank" rel="noopener noreferrer">Register</a> | <a href="{{ "/webinar/the-geography-of-access/" | relative_url }}" target="_blank" rel="noopener noreferrer">Details</a> | <a href="https://www.youtube.com/watch?v=dBdYVcDre7Q&t=6s" target="_blank" rel="noopener noreferrer">View here</a> |
 
 {% include section.html %}
 
