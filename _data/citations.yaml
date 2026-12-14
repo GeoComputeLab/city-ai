@@ -1,5 +1,46 @@
 # DO NOT EDIT, GENERATED AUTOMATICALLY
 
+- id: doi:10.1038/s41558-026-02788-6
+  title: Heat perceptions embodied in social media
+  authors:
+  - Fangzheng Lyu
+  publisher: Nature Climate Change
+  date: '2026-12-07'
+  link: https://doi.org/hcwbmk
+  orcid: 0000-0001-5180-0380
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.15302/j-laf-2026-0048
+  title: 'Urban Heat Island Evaluation From Physical and Social Perspectives: Evidence
+    From Urban Sensing Networks and Social Media Data'
+  authors:
+  - Fangzheng LYU
+  - Xinlin MA
+  - Yan SONG
+  publisher: Landscape Architecture Frontiers
+  date: '2026-01-01'
+  link: https://doi.org/hcw7wp
+  orcid: 0000-0001-5180-0380
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1109/jstars.2026.3751958
+  title: 'MURD-ViT: Multimodal Urban Retrofitting Detection Using Street View Imagery
+    and Demographic Data'
+  authors:
+  - Raj Bhattarai
+  - Shaowen Wang
+  - Yan Song
+  - Xinlin Ma
+  - Yunfan Kang
+  - Alexander Michels
+  - Fangzheng Lyu
+  publisher: IEEE Journal of Selected Topics in Applied Earth Observations and Remote
+    Sensing
+  date: '2026-01-01'
+  link: https://doi.org/hcwbvs
+  orcid: 0000-0001-5180-0380
+  plugin: orcid.py
+  file: orcid.yaml
 - id: doi:10.1016/j.compenvurbsys.2026.102458
   title: 'Customized decision-making support per location''s characteristics of spatial
     accessibility: A case study of emergency healthcare in New York City'
